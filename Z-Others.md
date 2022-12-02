@@ -54,9 +54,7 @@ mul  38  39
 // Div the data in memory index 38 by the data in memory index 39
 div  38  39
 
-// Div the data in memory index 39 by the data in memory index 38
-// And then return the right-hand side
-// From the decimal's perspective as the result
+// Mod the data in memory index 38 by the data in memory index 39
 mod  38  39
 
 // Div the data in memory index 39 by the data in memory index 38
@@ -95,8 +93,6 @@ jne  1   2   0
 
 - `-|, \t` can divide between a command and its argument(s).
 
-- All non-allowed characters are neglected by the compiler.
-
 - Only the compiler will stop you from writing to the `ROM`.
 
 - Manually compiling to a `.ufbb` file is NOT recommended.
@@ -105,13 +101,13 @@ jne  1   2   0
 
 # Memory
 
-|Index	|Values		|ROM?	|
+|Index  |Values   |ROM? |
 |:-----:|:-------:|:---:|
-|0			|' '			|Yes	|
-|1-26		|'A'-'Z'	|Yes	|
-|27-36	|'0'-'9'	|Yes	|
-|37			|'\n'			|Yes	|
-|38-255	|'\u0000'	|No		|
+|0      |' '      |Yes  |
+|1-26   |'A'-'Z'  |Yes  |
+|27-36  |'0'-'9'  |Yes  |
+|37     |'\n'     |Yes  |
+|38-255	|'\u0000' |No   |
 
 ---
 
