@@ -101,6 +101,8 @@ jne  1   2   0
 
 # Memory
 
+## Memory Table
+
 |Index  |Values   |ROM? |
 |:-----:|:-------:|:---:|
 |0      |' '      |Yes  |
@@ -108,6 +110,28 @@ jne  1   2   0
 |27-36  |'0'-'9'  |Yes  |
 |37     |'\n'     |Yes  |
 |38-255	|'\u0000' |No   |
+
+## Pointing To Memory
+
+It can be done in several ways as of the moment:
+
+```python
+// Point to memory index 38 as an argument
+print 38
+
+// Or
+print "$038"
+
+// Or inline the data itself
+print "Some random stuff"
+
+// Or add the data in memory to even more data
+print "Some random stuff: $038"
+
+// This will definitely not work,
+// It will throw a compilation error.
+print $038
+```
 
 ---
 
