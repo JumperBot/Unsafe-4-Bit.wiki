@@ -16,7 +16,7 @@ And you would never be able to read this at all.
 ## Usage
 
 ```shell
-java -jar UFB.jar [ -flags ] [ file ]
+ufb [ -flags ] [ file ]
 ```
 
 ---
@@ -43,11 +43,11 @@ java -jar UFB.jar [ -flags ] [ file ]
 ## Examples
 
 ```shell
-java UFB -pnv
-java UFB -p
-java UFB -m
-java UFB -nvp
-java UFB -pnhv
-java UFB -mn
-java UFB -b ../test/UFB/Main.ufbb
+ufb -pnv
+ufb -p
+ufb -m
+ufb -nvp
+ufb -pnhv
+ufb -mn
+ufb -b ../test/UFB/Main.ufbb
 ```

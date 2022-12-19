@@ -7,18 +7,18 @@
 
 ---
 
-[![Banner.png](https://github.com/JumperBot/Unsafe-4-Bit/blob/master/ShortenedBanner.png)]()
+[![Banner.png](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/ShortenedBanner.png)]()
 
-[![UFBDesc.apng](https://github.com/JumperBot/Unsafe-4-Bit/blob/master/UFBDesc.apng)]()
+[![UFBDesc.apng](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/UFBDesc.apng)]()
 ---
 
-> Unsafe Four Bit / UFB / Unsafe-4-Bit is a fast-paced, compiled-interpreted, dynamically-typed, imperative-procedural programming language built on top of the Java programming language.
+> Unsafe Four Bit / UFB / Unsafe-4-Bit is a fast-paced, compiled-interpreted, dynamically-typed, imperative-procedural programming language built on top of the Rust programming language.
 
 ---
 
 UFB reminds you of its ***lower-level counterparts*** as you manage your ***"RAM"***.
 
-The [256 bytes of memory](./Z-Others#Memory) is divided into two parts: ROM and non-ROM.
+The [256 items in memory](./Z-Others#Memory) is divided into two parts: ROM and non-ROM.
 
 This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
@@ -30,9 +30,9 @@ This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
 # ➕ Installation ⬇️
 
-Download the ***latest*** `.jar` file:
+Download the ***latest*** binary:
 
-https://github.com/JumperBot/Unsafe-4-Bit/raw/master/build/UFB.jar
+https://github.com/JumperBot/Unsafe-4-Bit/raw/master/build/ufb
 
 Or clone the repository and get continous updates:
 

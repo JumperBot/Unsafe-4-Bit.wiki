@@ -16,7 +16,7 @@ And this would be the slowest language ever.
 ## Usage
 
 ```shell
-java -jar UFB.jar -c [ -flags ] [ file ]
+ufb -c [ -flags ] [ file ]
 ```
 
 ---
@@ -37,12 +37,12 @@ java -jar UFB.jar -c [ -flags ] [ file ]
 ## Examples
 
 ```shell
-java UFB -pnv
-java UFB -p
-java UFB -m
-java UFB -nvp
-java UFB -pnhv
-java UFB -mn
-java UFB -c ../test/UFB/Main.ufb
-java UFB -c --unoptimized ../test/UFB/Main.ufb
+ufb -pnv
+ufb -p
+ufb -m
+ufb -nvp
+ufb -pnhv
+ufb -mn
+ufb -c ../test/UFB/Main.ufb
+ufb -c --unoptimized ../test/UFB/Main.ufb
 ```

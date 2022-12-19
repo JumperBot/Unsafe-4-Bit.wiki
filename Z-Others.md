@@ -128,6 +128,10 @@ print "Some random stuff"
 // Or add the data in memory to even more data
 print "Some random stuff: $038"
 
+// Or label the memory index for convinience
+label 38 hi
+print "${hi}"
+
 // This will definitely not work,
 // It will throw a compilation error.
 print $038
