@@ -9,7 +9,6 @@
 
 [![Banner.png](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/ShortenedBanner.png)]()
 
-[![UFBDesc.apng](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/UFBDesc.apng)]()
 ---
 
 > Unsafe Four Bit / UFB / Unsafe-4-Bit is a fast-paced, compiled-interpreted, dynamically-typed, imperative-procedural programming language built on top of the Rust programming language.
