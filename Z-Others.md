@@ -8,13 +8,13 @@
 nop
 ```
 ---
-#### ✏️ wvar (Write Variable) ⬇️
+#### ✏️ wvar (Write Value) ⬇️
 ```python
 // Write the data "Hello World" into memory index 38
 wvar  38  "Hello World"
 ```
 ---
-#### 🔒 nvar (Null Variable) ⬇️
+#### 🔒 nvar (Null Value) ⬇️
 ```python
 // Remove data in memory index 38
 nvar  38
@@ -66,7 +66,7 @@ rmod  38  39
 // NOTE: the result will always be stored in the first memory index
 ```
 ---
-#### 🔀 jump (Jump To Command) ⬇️
+#### 🔀 jump (Jump / Goto) ⬇️
 ```python
 // Jump to command number 0
 // Only if the data in memory index 1 is more than the latter
@@ -172,7 +172,7 @@ print $038
 Write "Hello World" to memory index: 38
 */
 wvar  38  "Hello World "
-// Print the variable residing in memory index: 38
+// Print the value residing in memory index: 38
 print 38
 /* Jump to command no. 0
    if the values in memory indexes 0 and 0 are equal */
