@@ -66,7 +66,7 @@ rmod  38  39
 // NOTE: the result will always be stored in the first memory index
 ```
 ---
-#### 🔀 jump (Jump Statement) ⬇️
+#### 🔀 jump (Jump To Command) ⬇️
 ```python
 // Jump to command number 0
 // Only if the data in memory index 1 is more than the latter
@@ -84,7 +84,22 @@ je   1   2   0
 // Only if the data in memory index 1 is not equal to the latter
 jne  1   2   0
 ```
+---
+#### 🗃️ file (File Operation) ⬇️
+```python
+// Write data in memory index 38 into "(???.ufbb DIR)/test.txt"
+wfile   38  "test.txt"
 
+// Read data in "(???.ufbb DIR)/ha/ha.txt" into memory index 38
+rfile   38  "ha/ha.txt"
+
+// Delete the file / folder "/home/t"
+dfile   "/home/t"
+
+// NOTE: wfile will also create the parent folders for you
+// NOTE: dfile will also delete the subfolders for you
+// NOTE: if the command fails, the program terminates
+```
 ---
 
 ### More Info
