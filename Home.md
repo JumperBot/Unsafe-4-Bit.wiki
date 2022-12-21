@@ -50,7 +50,7 @@ git clone https://github.com/JumperBot/Unsafe-4-Bit.git
 /*
 Write "Hello World" to memory index: 38
 */
-wvar  38  "Hello World"
+wvar  38  "Hello World "
 // Print the variable residing in memory index: 38
 print 38
 /* Jump to command no. 0
