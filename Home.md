@@ -1,23 +1,18 @@
 <div align="center">
 
-[![License Type Badge](https://img.shields.io/badge/license-GPL--3.0-blue?style=for-the-badge)]()
-[![Version Tag  Badge](https://img.shields.io/github/v/release/JumperBot/Unsafe-4-Bit?color=green&style=for-the-badge)]()
-[![Code Size    Badge](https://img.shields.io/github/languages/code-size/JumperBot/Unsafe-4-Bit?color=orange&style=for-the-badge)]()
-[![Repo Size    Badge](https://img.shields.io/github/repo-size/JumperBot/Unsafe-4-Bit?color=red&style=for-the-badge)]()
+[![Banner.png](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/ShortenedBanner.png)](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/ShortenedBanner.png)
 
 ---
 
-[![Banner.png](https://github.com/JumperBot/Unsafe-4-Bit/blob/6ef49ec496f9fd6120c2088980c6aa754eb08c68/ShortenedBanner.png)]()
-
----
-
-> Unsafe Four Bit / UFB / Unsafe-4-Bit is a fast-paced, compiled-interpreted, dynamically-typed, imperative-procedural programming language built on top of the Rust programming language.
+> Unsafe Four Bit | UFB | Unsafe-4-Bit  
+> Fast-Paced | Compiled-Interpreted | Dynamically-Typed | Imperative-Procedural  
+> Programming Language Built With Rust.
 
 ---
 
 UFB reminds you of its ***lower-level counterparts*** as you manage your ***"RAM"***.
 
-The [256 items in memory](./Z-Others#Memory) is divided into two parts: ROM and non-ROM.
+The [**`256 items in memory`**](./Z-Others#Memory) is divided into two parts: ROM and non-ROM.
 
 This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
@@ -27,13 +22,11 @@ This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
 <div align="center">
 
-# ➕ Installation ⬇️
+# :heavy_plus_sign: [**`Installation`**](./#heavy_plus_sign-installation-arrow_down) :arrow_down:
 
-Download the ***latest*** binary:
+### [**`Download The Latest Binary`**](https://github.com/JumperBot/Unsafe-4-Bit/releases/latest)
 
-https://github.com/JumperBot/Unsafe-4-Bit/raw/master/build/ufb
-
-Or clone the repository and get continous updates:
+### [**`Or Clone The Repository And Get Continous Updates`**](./#or-clone-the-repository-and-get-continous-updates):
 
 ```bash
 git clone https://github.com/JumperBot/Unsafe-4-Bit.git
@@ -42,6 +35,12 @@ git clone https://github.com/JumperBot/Unsafe-4-Bit.git
 </div>
 
 ---
+
+<div align="center">
+
+# :wrench: [**`Example`**](./#wrench-example-hammer) :hammer:
+
+</div>
 
 ```python
 // This program creates an endless background of "Hello World"s.
@@ -58,4 +57,3 @@ je    0  0  0
 // Empty out memory index 38 to avoid memory leakage
 nvar  38
 ```
-
