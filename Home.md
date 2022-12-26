@@ -22,11 +22,11 @@ This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
 <div align="center">
 
-# :heavy_plus_sign: [**`Installation`**](./#heavy_plus_sign-installation-arrow_down) :arrow_down:
+# ➕ [Installation](https://github.com/JumperBot/Unsafe-4-Bit/wiki/Home/#installation) ⬇️ 
 
 ### [**`Download The Latest Binary`**](https://github.com/JumperBot/Unsafe-4-Bit/releases/latest)
 
-### [**`Or Clone The Repository And Get Continous Updates`**](./#or-clone-the-repository-and-get-continous-updates):
+### [**`Or Clone The Repository And Get Continous Updates`**](https://github.com/JumperBot/Unsafe-4-Bit/wiki/Home/#or-clone-the-repository-and-get-continous-updates):
 
 ```bash
 git clone https://github.com/JumperBot/Unsafe-4-Bit.git
@@ -38,7 +38,7 @@ git clone https://github.com/JumperBot/Unsafe-4-Bit.git
 
 <div align="center">
 
-# :wrench: [**`Example`**](./#wrench-example-hammer) :hammer:
+# 🔧 [Example](https://github.com/JumperBot/Unsafe-4-Bit/wiki/Home/#example) 🔨
 
 </div>
 
