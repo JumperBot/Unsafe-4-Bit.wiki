@@ -22,7 +22,7 @@ This ***"freedom"*** lets you ***"shoot yourself in the foot"***.
 
 <div align="center">
 
-# ➕ [Installation](https://github.com/JumperBot/Unsafe-4-Bit/wiki/#installation) ⬇️ 
+# ➕ [Installation](https://github.com/JumperBot/Unsafe-4-Bit/wiki/#-installation-) ⬇️ 
 
 ### [**`Download The Latest Binary`**](https://github.com/JumperBot/Unsafe-4-Bit/releases/latest)
 
@@ -38,7 +38,7 @@ git clone https://github.com/JumperBot/Unsafe-4-Bit.git
 
 <div align="center">
 
-# 🔧 [Example](https://github.com/JumperBot/Unsafe-4-Bit/wiki/#example) 🔨
+# 🔧 [Example](https://github.com/JumperBot/Unsafe-4-Bit/wiki/#-example-) 🔨
 
 </div>
 
